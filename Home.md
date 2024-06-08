@@ -4,4 +4,4 @@ This tutorial is for hardening your Apache server installed on Linux VPS. These 
 
 What constitutes a suitable level of security for your application is up to you. As the license says, I am not responsible for any damages, security breaches, etc from any security holes in the setup in this tutorial.
 
-Please note, the settings in this tutorial are not compatible with Rails.
+Please note, the settings in this tutorial are not all going to be compatible with Rails.
